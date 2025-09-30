@@ -1,0 +1,243 @@
+/*
+  Localizable.strings
+  Nomi
+
+  Created by Bas Schimmel on 28/09/2022.
+  
+*/
+
+//general texts
+"confirm" = "Bevestigen";
+"next" = "Volgende";
+"sign_out"="Uitloggen";
+"cancel"="Annuleren";
+"no_message_send" = "Nog geen berichten verstuurd";
+"yesterday" = "Gisteren";
+"today" = "Vandaag";
+"home_view_favorites_title" = "Favorieten";
+"user_policy" = "Gebruikers Overeenkomst";
+
+//navigation
+"tab_chats" = "Chats";
+"tab_home" = "Home";
+"tab_events" = "Events";
+"tab_profile" = "Profiel";
+"tab_facebook_feature" = "Smoelenboek";
+
+//login view
+"login_content_email" = "E-mailadres...";
+"login_content_password"= "Wachtwoord...";
+"login_btn_confirm" = "Bevestigen";
+
+// Login Controller
+"login_controller_empty_email" = "Vul a.u.b. een email in.";
+"login_controller_empty_password" = "Vul a.u.b. een wachtwoord in.";
+
+// FIXME: Dit is redelijk aanvallend naar een gebruiker.
+"login_controller_wrong_email_or_password" = "U heeft een verkeerd email adres of wachtwoord ingevuld.";
+
+// Onboarding Controller
+"onboarding_controller_old_password" = "Vul a.u.b. het oude wachtwoord in.";
+"onboarding_controller_new_password" = "Vul a.u.b. een nieuw wachtwoord in.";
+"onboarding_controller_password_requirements" = "Het wachtwoord moet minimaal het volgende bevatten: 1 cijfer, 1 kleine letter, 1 hoofdletter, 1 speciaal karakter. Verder mag het wachtwoord geen spaties bevatten en moet het minimaal 6 tekens bevatten.";
+"onboarding_controller_confirm_password" = "Vul a.u.b. een wachtwoord ter bevestiging in.";
+"onboarding_controller_password_do_not_match_message" = "De wachtwoorden komen niet overeen, probeer het opnieuw.";
+"onboarding_controller_wrong_old_password" = "Het oude wachtwoord klopt niet.";
+
+// ChangePassword view
+"change_password_content_message" = "Wachtwoord wijzigen";
+"change_password_caption_old_pass" = "Voer hier je oude wachtwoord in";
+"change_password_caption_new_pass" = "Voer hier je nieuwe wachtwoord in";
+"change_password_caption_confirm_pass" = "Herhaal je nieuwe wachtwoord";
+
+"change_password_hint_old_pass" = "Oud wachtwoord...";
+"change_password_hint_new_pass" = "Nieuw wachtwoord...";
+"change_password_hint_confirm_pass" = "Bevestig nieuw wachtwoord...";
+
+//pick avatar view
+"profile_avatar_title" = "Kies een profielfoto";
+
+//pick color view
+"profile_color_title" = "Kies een kleur";
+
+//pick hobbies view
+"profile_hobbies_title" = "Kies hobby's";
+
+//profile view
+"profile_edit_btn" = "Profiel bewerken";
+"profile_info_bio" = "Over mijn situatie";
+"profile_info_hobbies" = "Hobby's";
+"profile_info_title"="Mijn profiel";
+"profile_info_alert"="Weet je zeker dat je wilt uitloggen?";
+
+//edit profile info
+"edit_profile_header" = "Account";
+"edit_profile_content_favorite_colour" = "Favoriete Kleur";
+"edit_profile_content_hobbies"="Hobby's";
+"edit_profile_content_bio"="Bio";
+"edit_profile_content_city"="Stad";
+"edit_profile_content_header"="Over Mij";
+"edit_profile_info_lastname"="Achternaam";
+"edit_profile_info_firstname"="Voornaam";
+"edit_profile_info_header" = "Naam";
+"edit_profile_security_header" = "Wachtwoord en beveiliging";
+"edit_profile_security_content_change_password" = "Wijzig wachtwoord";
+
+// Edit City View
+"edit_profile_city_header" = "Stad";
+"edit_profile_city_toolbar_button_save" = "Opslaan";
+"edit_profile_city_edit_footer" = "Waar woon je?";
+"edit_profile_city_edit_header" = "Bewerken";
+
+// Edit Bio View
+"edit_profile_bio_header" = "Bio";
+"edit_profile_bio_toolbar_button_save" = "Opslaan";
+"edit_profile_bio_edit_footer" = "Wat wil je over jezelf delen?";
+"edit_profile_bio_edit_header" = "Bewerken";
+
+// Edit Hobbies View
+"edit_profile_hobbies_header" = "Hobby's";
+"edit_profile_hobbies_button_add_hobby" = "Toevoegen";
+"edit_profile_hobbies_edit_footer" = "Wat zijn jouw hobby's of vind je leuk om te doen?";
+"edit_profile_hobbies_edit_header" = "Bewerken";
+
+// Add Hobbies View
+"edit_profile_add_hobby_sheet_header" = "Hobby";
+"edit_profile_add_hobby_sheet_cancel" = "Annuleren";
+"edit_profile_add_hobby_sheet_add" = "Toevoegen";
+"edit_profile_add_hobby_sheet_hobby_label" = "Hobby:";
+"edit_profile_add_hobby_sheet_edit_footer" = "Voeg iets toe wat je leuk vindt om te doen";
+
+// Edit Color View
+"edit_profile_content_your_colour" = "Kies een kleur";
+"edit_profile_content_your_avatar" = "Kies een profielfoto";
+
+// Change Password View
+"edit_profile_change_password_header" = "Wijzig wachtwoord";
+"edit_profile_change_password_content_header" = "Huidig wachtwoord";
+"edit_profile_change_password_content_footer" = "Voer hier je huidige wachtwoord in.";
+"edit_profile_change_password_wrong_current_password" = "Het wachtwoord is onjuist, probeer het alstublieft opnieuw.";
+"edit_profile_change_password_sheet_cancel" = "Annuleren";
+"edit_profile_change_password_sheet_change" = "Wijzigen";
+"edit_profile_change_password_sheet_new_password" = "Nieuw";
+"edit_profile_change_password_sheet_verify_password" = "Verifieer";
+"edit_profile_change_password_sheet_new_password_placeholder" = "voer nieuw wachtwoord in";
+"edit_profile_change_password_sheet_verify_password_placeholder" = "herhaal nieuw wachtwoord";
+"edit_profile_change_password_sheet_succes_alert_ok" = "Oké";
+"edit_profile_change_password_sheet_succes_alert_header" = "Je wachtwoord is succesvol opgeslagen!";
+"edit_profile_change_password_sheet_accept_policy" = "Ik ga akkoord met Nomi\'s";
+"edit_profile_change_password_sheet_and" = "en";
+"edit_profile_change_password_sheet_privacy" = "Privacy verklaring";
+
+//chats overview view
+"chats_overview_chat_send_yesterday" = "Gisteren";
+"chats_overview_chat_send_by_you_prefix" = "Jij";
+"chats_overview_chat_from_unkown_user" = "Onbekend";
+"chats_overview_private_not_allowed" = "Je hebt geen toegang tot privé chats";
+"chat_view_has_private_disabled" = "Deze gebruiker is niet toegestaan om privé chats te gebruiken";
+"chat_view_has_private_not_allowed" = "Je hebt geen toegang tot privé chats";
+
+//chat view
+"chat_view_placeholder_message" = "Bericht...";
+"chat_view_blocked_by" = "Je bent geblokkeerd door deze gebruiker.";
+"chat_view_has_blocked" = "Je hebt deze gebruiker geblokkeerd.";
+"chat_view_admin_blocked" = "Je bent geblokkeerd door de beheerder.";
+
+// General Channel
+"chat_general_channel_header" = "Forum";
+"chat_general_channel_description" = "Voor alle Nomi's";
+
+//create chatview
+
+"create_chat_view_header_users"="Gebruikers";
+"create_chat_view_header_groupchat"="Groepen";
+"create_chat_view_yes" = "Ja";
+"create_chat_view_no" = "Nee";
+"create_chat_view_start_chat_with" = "Een chat beginnen met";
+
+//create groupchat view
+"create_groupchat_new" = "Nieuwe groep";
+"create_groupchat_add_members" = "Voeg deelnemers toe";
+"create_groupchat_display_groupsname" = "Groepsnaam";
+"create_groupchat_display_description" = "Beschrijving";
+"create_groupchat_display_members" = "Deelnemers";
+"create_groupchat_create" = "Groep aanmaken";
+"create_groupchat_display_groupsfoto" = "Voeg een foto toe";
+"create_groupchat_navigation_title"="Nieuwe groep";
+"create_groupchat_alert"="Groep aangevraagd voor %@";
+
+//groupchat view
+"groupchat_empty_groupchat_message" = "Er zijn nog geen berichten in deze groupchat";
+"groupchat_message_placeholder" = "Bericht...";
+"group_invite_text" = "Je bent uitgenodigd!";
+"group_invite_partake" = "Wil je deelnemen aan deze chat?";
+"group_invite_accept" = "Accepteren";
+"group_invite_decline" = "Annuleren";
+
+//groupchat detail view
+"groupchat_detail_nav_members" = "Deelnemers";
+"groupchat_detail_nav_invites" = "Verzoeken";
+"groupchat_detail_add_members" = "Voeg deelnemers toe!";
+"groupchat_detail_leave" = "Verlaat groep";
+"groupchat_detail_delete_member" = "Verwijder deelnemer";
+"groupchat_detail_add_members_confirm" = "Toevoegen";
+"groupchat_detail_inspect_profile" = "Bekijk profiel";
+"groupchat_detail_prefix" = "Groep · ";
+"groupchat_detail_created_by_prefix" = "Aangemaakt door ";
+"groupchat_detail_created_at_prefix" = "Aangemaakt op ";
+
+"groupchat_detail_expand_text" = "lees meer";
+"groupchat_detail_expanded_text" = "lees minder";
+
+//profilesOverviewView
+"age"="jaar";
+"community_about_user" = "Over";
+"community_user_chat_button" = "Chat";
+"community_user_report_button" = "Rapporteer";
+"community_user_block_button" = "Blok";
+"community_user_unblock_button" = "Unblok";
+
+// Report user
+"report_user" = "Waarom wil je deze gebruiker rapporteren?";
+"user_report_spam" = "Spam";
+"user_report_intimidation" = "Intimidatie";
+"user_report_behaviour" = "Ongewenst gedrag";
+"user_report_language" = "Ongewenst taalgebruik";
+"user_report_other" = "Overig";
+
+// --- Custom - NomiPhotoPicker ---
+"photo_picker_actionsheet_title_profile_picture" = "Wijzig profiel foto";
+"photo_picker_actionsheet_take_photo" = "Maak foto";
+"photo_picker_actionsheet_open_library" = "Kies uit gallerij";
+"photo_picker_actionsheet_open_nomi_select" = "Kies een avatar";
+
+//event-overview
+"event_overview_no_events" = "Er zijn momenteel geen events beschikbaar, kijk op een later moment hier weer terug!";
+
+//event-detail-view
+"event_detail_view_place" = "Waar?";
+"event_detail_view_date" = "Wanneer?";
+"event_detail_view_participants" = "Wie komt er nog meer?";
+"event_detail_view_button_clicked" = "Annuleren";
+"event_detail_view_button_not_clicked" = "Deelnemen";
+"event_detail_no_events_desc" = "Er zijn momenteel geen andere deelnemers.";
+"event_detail_view_user_joining_list" = "Jij";
+
+// Hobbies
+"hobby_soccer" = "voetbal";
+"hobby_basketbal" = "basketbal";
+"hobby_hockey" = "hockey";
+"hobby_dancing" = "dansen";
+"hobby_singing" = "zingen";
+"hobby_music" = "muziek";
+"hobby_photography" = "fotografie";
+"hobby_movies" = "films";
+"hobby_games" = "games";
+
+// Home Page
+"home_join_general_chat" = "Chat";
+"home_live_general_chat_link" = "Forum";
+"home_libary" = "Info";
+"upcoming_events_title" = "Eerst volgende event";
+"home_livestream" = "Livestream";
+"home_welcome" = "Welkom!";

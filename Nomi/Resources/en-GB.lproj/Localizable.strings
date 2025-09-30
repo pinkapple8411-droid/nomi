@@ -1,0 +1,119 @@
+/* 
+  Localizable.strings
+  Nomi
+
+  Created by Bas Schimmel on 28/09/2022.
+  
+*/
+
+//general texts
+"confirm" = "bevestigen";
+"next" = "volgende";
+"sign_out"="Uitloggen";
+"cancel"="Annuleren";
+
+
+//navigation
+"tab_chats" = "Berichten";
+"tab_home" = "Overzicht";
+"tab_events" = "Evenementen";
+"tab_profile" = "Profiel";
+"tab_facebook_feature" = "Smoelenboek";
+
+
+//login view
+"login_content_email" = "E-mailadres...";
+"login_content_password"= "Wachtwoord...";
+"login_btn_confirm" = "Bevestigen";
+
+// ChangePassword view
+"change_password_content_message" = "wachtwoord wijzigen";
+"change_password_caption_old_pass" = "Voer hier je oude wachtwoord in";
+"change_password_caption_new_pass" = "Voer hier je nieuwe wachtwoord in";
+"change_password_caption_confirm_pass" = "herhaal je nieuwe wachtwoord";
+
+"change_password_hint_old_pass" = "Oud wachtwoord...";
+"change_password_hint_new_pass" = "Nieuw wachtwoord...";
+"change_password_hint_confirm_pass" = "Bevestig nieuw wachtwoord...";
+
+//pick avatar view
+"profile_avatar_title" = "Kies een profielfoto";
+
+//pick color view
+"profile_color_title" = "Kies een kleur";
+
+//pick hobbies view
+"profile_hobbies_title" = "Kies hobby's";
+
+//profile view
+"profile_edit_btn" = "Profiel bewerken";
+"profile_info_bio" = "Bio";
+"profile_info_hobbies" = "hobby's";
+"profile_info_title"="Mijn profiel";
+"profile_info_alert"="Weet je zeker dat je wilt uitloggen?";
+
+//edit profile info
+
+"edit_profile_content_favorite_colour" = "Favoriete kleur";
+"edit_profile_content_hobbies"="Hobby's";
+"edit_profile_content_your_colour" = "Kies een kleur";
+"edit_profile_content_your_avatar" = "Kies een profielfoto";
+
+//chats overview view
+"chats_overview_header_general" = "Algemeen";
+"chats_overview_header_groups" = "Groepen";
+"chats_overview_header_private_chats" = "Prive berichten";
+"chats_overview_private_chat_message" = "Je hebt nog geen prive berichten";
+"chats_overview_group_message" = "Je hebt nog geen groepsgesprekken";
+"chats_overview_title" = "Berichten";
+"chats_overview_chat_send_yesterday" = "Gisteren";
+
+//chat view
+"chat_view_empty_chat_message" = "Er zijn nog geen berichten.";
+"chat_view_placeholder_message"="Bericht...";
+
+//create chatview
+
+"create_chat_view_nav_users"="Gebruikers";
+"create_chat_view_header_users"="Gebruikers";
+"create_chat_view_nav_groupchat"="Groepsgesprekken";
+"create_chat_view_header_groupchat"="Groepsgesprekken";
+
+//create groupchat view
+"create_groupchat_new" = "Nieuwe groep";
+"create_groupchat_add_members" = "Voeg deelnemers toe";
+"create_groupchat_display_groupsname" = "Groepsnaam";
+"create_groupchat_display_description" = "Beschrijving";
+"create_groupchat_display_members" = "Deelnemers";
+"create_groupchat_create" = "Groep aanmaken";
+"create_groupchat_display_groupsfoto" = "Voeg een foto toe";
+"create_groupchat_navigation_title"="Nieuwe groep";
+"create_groupchat_alert"="Groep aangevraagd voor %@";
+
+//groupchat view
+"groupchat_empty_groupchat_message" = "Er zijn nog geen berichten in deze groupchat";
+"groupchat_message_placeholder" = "Bericht...";
+
+//groupchat detail view
+"groupchat_detail_nav_members" = "Deelnemers";
+"groupchat_detail_nav_invites" = "Verzoeken";
+"groupchat_detail_add_members" = "Voeg deelnemers toe!";
+"groupchat_detail_delete_member" = "Verwijder deelnemer";
+"groupchat_detail_add_members_confirm" = "Voeg toe";
+"groupchat_detail_inspect_profile" = "Bekijk profiel";
+
+//profilesOverviewView
+"age"="jaar";
+
+// --- Custom - NomiPhotoPicker ---
+"photo_picker_actionsheet_title_profile_picture" = "Edit Profile Picture";
+"photo_picker_actionsheet_take_photo" = "Take a photo";
+"photo_picker_actionsheet_open_library" = "Choose from library";
+
+//event-detail-view
+"event_detail_view_place" = "Waar?";
+"event_detail_view_date" = "Wanneer?";
+"event_detail_view_participants" = "Wie komt er nog meer?";
+"event_detail_view_button_clicked" = "Jij doet mee!";
+"event_detail_view_button_not_clicked" = "doe mee!";
+
