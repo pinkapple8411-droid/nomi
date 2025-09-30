@@ -1,0 +1,20 @@
+name: Debug Log Runner
+
+on:
+  push:
+    branches:
+      - master # 💡 당신이 코드를 푸시한 브랜치 이름(master)을 사용합니다.
+      - main # (선택 사항) 혹시 main 브랜치를 사용한다면 추가
+
+jobs:
+  run_logs:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Dummy Test Execution
+        run: |
+          echo "Simulating app run to capture logs..."
+          echo "Action completed successfully."
